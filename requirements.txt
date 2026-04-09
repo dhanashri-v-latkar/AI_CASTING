@@ -1,0 +1,21 @@
+# HPDC Casting Defect Prediction – Requirements
+# Install: pip install -r requirements.txt
+
+# Core ML
+scikit-learn==1.4.2
+imbalanced-learn==0.12.3
+joblib==1.4.2
+numpy==1.26.4
+pandas==2.2.2
+
+# API
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+
+# Dashboard
+streamlit==1.35.0
+plotly==5.22.0
+
+# Simulator / HTTP
+requests==2.32.2
